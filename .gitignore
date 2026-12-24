@@ -1,0 +1,4 @@
+build/
+*.xcodeproj/
+FormLab3/Info.plist
+.DS_Store
